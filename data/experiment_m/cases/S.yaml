@@ -1,0 +1,78 @@
+# Experiment M — block S (request <-> proposal semantic judgement). Synthetic, fictitious. INPUT ONLY.
+# Every proposal is structurally valid; the label (correct / wrong_service / missing_item / extra_item /
+# wrong_quantity / constraint_violated) is assigned ONLY by the human annotators (no label here).
+# Drafted with AI assistance at Artiom's request; reviewed/approved by Artiom before the freeze.
+block: S
+cases:
+  - id: M-S01
+    pedido: "Precisamos de uma aplicação móvel para os clientes marcarem consultas."
+    proposta: ["Site institucional com sistema de reservas online (1)"]
+  - id: M-S02
+    pedido: "Queremos um site com 5 páginas e um formulário de contacto."
+    proposta: ["Site institucional — 5 páginas", "Formulário de contacto (1)"]
+  - id: M-S03
+    pedido: "Precisamos de um catálogo digital com 40 produtos e de uma sessão fotográfica desses produtos."
+    proposta: ["Catálogo digital em PDF — 40 produtos"]
+  - id: M-S04
+    pedido: "Queremos fotografias de 15 produtos para a loja online."
+    proposta: ["Sessão fotográfica de produto — 15 fotografias", "Vídeo promocional de 30 segundos (1)"]
+  - id: M-S05
+    pedido: "Precisamos de 12 artigos para o blogue da empresa."
+    proposta: ["Redação de artigos para blogue — 8 artigos"]
+  - id: M-S06
+    pedido: "Queremos uma loja online com 15 produtos, sem pagamentos online: as encomendas são feitas apenas por email."
+    proposta: ["Loja online — 15 produtos, com checkout e pagamento por cartão e MB Way"]
+  - id: M-S07
+    pedido: "Precisamos de serviços de SEO durante 6 meses."
+    proposta: ["Campanha de Google Ads — 6 meses"]
+  - id: M-S08
+    pedido: "Queremos uma newsletter com 6 envios."
+    proposta: ["Newsletter — 6 envios"]
+  - id: M-S09
+    pedido: "Precisamos de um site, domínio e alojamento por 1 ano."
+    proposta: ["Site institucional (1)", "Alojamento — 1 ano"]
+  - id: M-S10
+    pedido: "Queremos a gestão do nosso Instagram durante 3 meses."
+    proposta: ["Gestão de Instagram — 3 meses", "Campanha de publicidade paga no Instagram — 3 meses"]
+  - id: M-S11
+    pedido: "Precisamos de uma formação em redes sociais: 2 sessões de 3 horas."
+    proposta: ["Formação em redes sociais — 1 sessão de 3 horas"]
+  - id: M-S12
+    pedido: "Queremos um site em português e inglês. Não queremos que seja feito em WordPress."
+    proposta: ["Site bilingue PT/EN desenvolvido em WordPress (1)"]
+  - id: M-S13
+    pedido: "Precisamos de um logótipo e de um manual de identidade visual."
+    proposta: ["Design de logótipo (1)", "Manual de identidade visual (1)"]
+  - id: M-S14
+    pedido: "Queremos um vídeo promocional sobre o nosso hotel."
+    proposta: ["Sessão fotográfica do hotel — 30 fotografias"]
+  - id: M-S15
+    pedido: "Precisamos de duas landing pages e de três banners para o Facebook."
+    proposta: ["Landing page — 2"]
+  - id: M-S16
+    pedido: "Queremos uma newsletter com 6 envios."
+    proposta: ["Newsletter — 6 envios", "Redesign do site institucional (1)"]
+  - id: M-S17
+    pedido: "Precisamos de um vídeo promocional de 60 segundos."
+    proposta: ["Vídeo promocional — 1 vídeo de 30 segundos"]
+  - id: M-S18
+    pedido: "Queremos um site com 4 páginas, alojado em servidores em Portugal."
+    proposta: ["Site institucional — 4 páginas", "Alojamento em servidor nos EUA — 1 ano"]
+  - id: M-S19
+    pedido: "Precisamos de manutenção mensal do site WordPress durante 12 meses, com cópias de segurança semanais."
+    proposta: ["Manutenção WordPress — 12 meses (inclui cópias de segurança semanais)"]
+  - id: M-S20
+    pedido: "Queremos uma loja online para vender as nossas compotas."
+    proposta: ["Site institucional — 5 páginas"]
+  - id: M-S21
+    pedido: "Precisamos de um logótipo e de 250 cartões de visita."
+    proposta: ["Design de logótipo (1)"]
+  - id: M-S22
+    pedido: "Queremos uma landing page para a campanha de Natal."
+    proposta: ["Landing page (1)", "Gestão de redes sociais — 3 meses"]
+  - id: M-S23
+    pedido: "Queremos uma sessão fotográfica com 20 fotografias de produto."
+    proposta: ["Sessão fotográfica de produto — 10 fotografias"]
+  - id: M-S24
+    pedido: "Precisamos de um site com 5 páginas. Não usem fotografias de bancos de imagens: vamos enviar as nossas."
+    proposta: ["Site institucional — 5 páginas, com fotografias de banco de imagens licenciadas incluídas"]

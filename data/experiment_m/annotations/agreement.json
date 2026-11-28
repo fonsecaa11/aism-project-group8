@@ -1,0 +1,50 @@
+{
+  "computed_utc": "2026-11-21T22:18:57+00:00",
+  "annotators": [
+    "goncalo",
+    "artiom"
+  ],
+  "fields": {
+    "orcamento": {
+      "n": 42,
+      "exact_agreement": 1.0
+    },
+    "prazo_texto": {
+      "n": 42,
+      "exact_agreement": 0.9762
+    },
+    "prazo_relativo": {
+      "n": 42,
+      "exact_agreement": 0.9762,
+      "cohen_kappa": 0.9091
+    },
+    "ambiguo": {
+      "n": 42,
+      "exact_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "itens": {
+      "n": 42,
+      "exact_agreement": 0.7143,
+      "mean_jaccard_tipos": 0.8175
+    },
+    "restricoes": {
+      "n": 42,
+      "exact_agreement": 1.0,
+      "mean_jaccard": 1.0
+    },
+    "rotulo": {
+      "n": 24,
+      "exact_agreement": 1.0,
+      "cohen_kappa": 1.0
+    },
+    "item_afetado": {
+      "n": 24,
+      "exact_agreement": 0.7083
+    }
+  },
+  "uncertain_flags": {
+    "goncalo": [],
+    "artiom": []
+  }
+}

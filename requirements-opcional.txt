@@ -1,0 +1,6 @@
+# Dependência OPCIONAL. Não é precisa para a demonstração nem para os testes.
+# Instalar depois de requirements.txt:  pip install -r requirements-opcional.txt
+#
+# Modelo local (Qwen3-4B) usado pelo Commercial Agent com emails reais.
+# Compila o llama.cpp, por isso precisa de um compilador C/C++ e de CMake.
+llama-cpp-python==0.3.37

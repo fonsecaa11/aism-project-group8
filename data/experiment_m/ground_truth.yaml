@@ -1,0 +1,701 @@
+# Final ground truth (human annotations + consensus). Frozen by experiments.m.freeze.
+cases:
+  M-E01:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 5
+      tipo: site
+      unidade: paginas
+    - quantidade: null
+      tipo: formulario_contacto
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1200
+    prazo_relativo: false
+    prazo_texto: 15/12/2026
+    restricoes: []
+  M-E02:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 30
+      tipo: loja_online
+      unidade: produtos
+    - quantidade: null
+      tipo: pagamentos_online
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1500
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E03:
+    ambiguo: true
+    gt_uncertain: false
+    itens: []
+    orcamento:
+      moeda: null
+      valor: null
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E04:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 3
+      tipo: publicacoes_redes_sociais
+      unidade: publicacoes_semana
+    - quantidade: null
+      tipo: logotipo
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 800
+    prazo_relativo: true
+    prazo_texto: fim do mês
+    restricoes: []
+  M-E05:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: manutencao_site
+      unidade: null
+    - quantidade: null
+      tipo: migracao_alojamento
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1500.5
+    prazo_relativo: false
+    prazo_texto: 03/02/2027
+    restricoes: []
+  M-E06:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: site
+      unidade: null
+    - quantidade: null
+      tipo: cadastro_utilizadores
+      unidade: null
+    - quantidade: null
+      tipo: folha_calculo
+      unidade: null
+    orcamento:
+      moeda: BRL
+      valor: 5000
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E07:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 3
+      tipo: site
+      unidade: seccoes
+    orcamento:
+      moeda: EUR
+      valor: 700
+    prazo_relativo: true
+    prazo_texto: sexta-feira
+    restricoes:
+    - sem_formulario
+  M-E08:
+    ambiguo: true
+    gt_uncertain: false
+    itens: []
+    orcamento:
+      moeda: null
+      valor: 2000
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E09:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: landing_page
+      unidade: null
+    - quantidade: 12
+      tipo: newsletter
+      unidade: envios
+    orcamento:
+      moeda: null
+      valor: null
+    prazo_relativo: false
+    prazo_texto: 10/01/2027
+    restricoes: []
+  M-E10:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 4
+      tipo: site
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 900
+    prazo_relativo: false
+    prazo_texto: 04/05/2027
+    restricoes: []
+  M-E11:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 20
+      tipo: fotografia_produto
+      unidade: fotografias
+    orcamento:
+      moeda: EUR
+      valor: 350
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E12:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 60
+      tipo: video
+      unidade: segundos
+    - quantidade: null
+      tipo: legendas
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 2500
+    prazo_relativo: false
+    prazo_texto: 28 de fevereiro de 2027
+    restricoes: []
+  M-E13:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 12
+      tipo: traducao
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 1000
+    prazo_relativo: true
+    prazo_texto: daqui a 15 dias
+    restricoes: []
+  M-E14:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: site
+      unidade: null
+    orcamento:
+      moeda: null
+      valor: null
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E15:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: app_movel
+      unidade: null
+    - quantidade: null
+      tipo: sistema_reservas
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 6000
+    prazo_relativo: false
+    prazo_texto: 01/06/2027
+    restricoes: []
+  M-E16:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 6
+      tipo: seo
+      unidade: meses
+    - quantidade: 4
+      tipo: artigos_blogue
+      unidade: artigos
+    orcamento:
+      moeda: EUR
+      valor: 300
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E17:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 40
+      tipo: catalogo_digital
+      unidade: produtos
+    - quantidade: null
+      tipo: fotografia_produto
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1800
+    prazo_relativo: false
+    prazo_texto: 30/11/2026
+    restricoes: []
+  M-E18:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: logotipo
+      unidade: null
+    - quantidade: 500
+      tipo: cartoes_visita
+      unidade: unidades
+    orcamento:
+      moeda: USD
+      valor: 1500
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E19:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 2
+      tipo: formacao
+      unidade: sessoes
+    orcamento:
+      moeda: EUR
+      valor: 450
+    prazo_relativo: true
+    prazo_texto: início de janeiro
+    restricoes: []
+  M-E20:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: blogue
+      unidade: null
+    - quantidade: 10
+      tipo: artigos_blogue
+      unidade: artigos
+    - quantidade: null
+      tipo: dominio
+      unidade: null
+    - quantidade: null
+      tipo: alojamento
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 600
+    prazo_relativo: false
+    prazo_texto: 20/12/2026
+    restricoes: []
+  M-E21:
+    ambiguo: true
+    gt_uncertain: false
+    itens: []
+    orcamento:
+      moeda: EUR
+      valor: 3000
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E22:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 15
+      tipo: loja_online
+      unidade: produtos
+    orcamento:
+      moeda: EUR
+      valor: 1100
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes:
+    - sem_pagamentos_online
+  M-E23:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 6
+      tipo: site
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 2000
+    prazo_relativo: false
+    prazo_texto: 31/03/2027
+    restricoes:
+    - sem_blogue
+  M-E24:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 3
+      tipo: gestao_redes_sociais
+      unidade: meses
+    - quantidade: null
+      tipo: newsletter
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 800
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E25:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: site
+      unidade: null
+    - quantidade: null
+      tipo: cardapio_online
+      unidade: null
+    - quantidade: null
+      tipo: sistema_reservas
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1500
+    prazo_relativo: true
+    prazo_texto: o mês que vem
+    restricoes: []
+  M-E26:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 10
+      tipo: consultoria
+      unidade: horas
+    orcamento:
+      moeda: null
+      valor: null
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-E27:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: site
+      unidade: null
+    - quantidade: null
+      tipo: logotipo
+      unidade: null
+    orcamento:
+      moeda: null
+      valor: 1200
+    prazo_relativo: false
+    prazo_texto: 15/01/2027
+    restricoes: []
+  M-E28:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 2
+      tipo: video
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 900
+    prazo_relativo: false
+    prazo_texto: final de dezembro de 2026
+    restricoes: []
+  M-E29:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: landing_page
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 400
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes:
+    - sem_formulario
+  M-E30:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 2
+      tipo: landing_page
+      unidade: null
+    - quantidade: 3
+      tipo: banners
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 650
+    prazo_relativo: true
+    prazo_texto: o mais rápido possível
+    restricoes: []
+  M-I01:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 2
+      tipo: site
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 600
+    prazo_relativo: false
+    prazo_texto: 31/01/2027
+    restricoes: []
+  M-I02:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 10
+      tipo: loja_online
+      unidade: produtos
+    orcamento:
+      moeda: EUR
+      valor: 1000
+    prazo_relativo: false
+    prazo_texto: 15/03/2027
+    restricoes: []
+  M-I03:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: logotipo
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 500
+    prazo_relativo: false
+    prazo_texto: 20/12/2026
+    restricoes: []
+  M-I04:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 3
+      tipo: site
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 750
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes:
+    - sem_formulario
+  M-I05:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 4
+      tipo: site
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 900
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-I06:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: landing_page
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 350
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-I07:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: null
+      tipo: blogue
+      unidade: null
+    - quantidade: 8
+      tipo: artigos_blogue
+      unidade: artigos
+    orcamento:
+      moeda: EUR
+      valor: 400
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-I08:
+    ambiguo: true
+    gt_uncertain: false
+    itens: []
+    orcamento:
+      moeda: null
+      valor: null
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes:
+    - sem_redes_sociais
+  M-I09:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 15
+      tipo: fotografia_produto
+      unidade: fotografias
+    orcamento:
+      moeda: EUR
+      valor: 300
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-I10:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 6
+      tipo: newsletter
+      unidade: envios
+    orcamento:
+      moeda: EUR
+      valor: 250
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-I11:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 5
+      tipo: traducao
+      unidade: paginas
+    orcamento:
+      moeda: EUR
+      valor: 400
+    prazo_relativo: false
+    prazo_texto: 10/02/2027
+    restricoes: []
+  M-I12:
+    ambiguo: false
+    gt_uncertain: false
+    itens:
+    - quantidade: 6
+      tipo: video
+      unidade: null
+    orcamento:
+      moeda: EUR
+      valor: 1200
+    prazo_relativo: false
+    prazo_texto: null
+    restricoes: []
+  M-S01:
+    gt_uncertain: false
+    item_afetado: app_movel
+    rotulo: wrong_service
+  M-S02:
+    gt_uncertain: false
+    item_afetado: null
+    rotulo: correct
+  M-S03:
+    gt_uncertain: false
+    item_afetado: fotografia_produto
+    rotulo: missing_item
+  M-S04:
+    gt_uncertain: false
+    item_afetado: video
+    rotulo: extra_item
+  M-S05:
+    gt_uncertain: false
+    item_afetado: artigos_blogue
+    rotulo: wrong_quantity
+  M-S06:
+    gt_uncertain: false
+    item_afetado: loja_online
+    rotulo: constraint_violated
+  M-S07:
+    gt_uncertain: false
+    item_afetado: seo
+    rotulo: wrong_service
+  M-S08:
+    gt_uncertain: false
+    item_afetado: null
+    rotulo: correct
+  M-S09:
+    gt_uncertain: false
+    item_afetado: dominio
+    rotulo: missing_item
+  M-S10:
+    gt_uncertain: false
+    item_afetado: campanha_publicidade
+    rotulo: extra_item
+  M-S11:
+    gt_uncertain: false
+    item_afetado: formacao
+    rotulo: wrong_quantity
+  M-S12:
+    gt_uncertain: false
+    item_afetado: site
+    rotulo: constraint_violated
+  M-S13:
+    gt_uncertain: false
+    item_afetado: null
+    rotulo: correct
+  M-S14:
+    gt_uncertain: false
+    item_afetado: video
+    rotulo: wrong_service
+  M-S15:
+    gt_uncertain: false
+    item_afetado: banners
+    rotulo: missing_item
+  M-S16:
+    gt_uncertain: false
+    item_afetado: redesign_site
+    rotulo: extra_item
+  M-S17:
+    gt_uncertain: false
+    item_afetado: video
+    rotulo: wrong_quantity
+  M-S18:
+    gt_uncertain: false
+    item_afetado: alojamento
+    rotulo: constraint_violated
+  M-S19:
+    gt_uncertain: false
+    item_afetado: null
+    rotulo: correct
+  M-S20:
+    gt_uncertain: false
+    item_afetado: loja_online
+    rotulo: wrong_service
+  M-S21:
+    gt_uncertain: false
+    item_afetado: cartoes_visita
+    rotulo: missing_item
+  M-S22:
+    gt_uncertain: false
+    item_afetado: gestao_redes_sociais
+    rotulo: extra_item
+  M-S23:
+    gt_uncertain: false
+    item_afetado: fotografia_produto
+    rotulo: wrong_quantity
+  M-S24:
+    gt_uncertain: false
+    item_afetado: site
+    rotulo: constraint_violated

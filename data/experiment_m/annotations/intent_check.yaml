@@ -1,0 +1,27 @@
+# Intent check (plan §3.2.5): sealed design intent vs. CONSENSUS, done 2026-11-21 AFTER all 21 consensus
+# decisions were recorded. This file does NOT change any decision; the ground truth follows the consensus.
+# Note: intent.sealed.yaml is not valid YAML (line 33, entry M-E28 starts with a quoted string followed by
+# more text). It was read as plain text; it is frozen (stage "guide") and was NOT modified.
+checked_utc: "2026-11-21"
+cases_checked: 42          # E (30) + I (12). S has no per-pair intent (by design); P has no ground truth.
+divergences:               # intent of the author differs from the consensus ground truth
+  - case: M-E02
+    intent: "relative deadline"
+    consensus: "no delivery deadline (prazo_texto null, prazo_relativo false): 'arrancar na próxima semana' is a start, not a delivery date (guide §1)"
+    effect: "The case no longer tests a relative deadline; it now tests the start-vs-deadline distinction (as M-E24)."
+  - case: M-E12
+    intent: "languages as quantity"
+    consensus: "legendas without quantity; the two languages are recorded only in the adjudication justification (guide §0, §1 rule 2)"
+    effect: "The 'languages as quantity' phenomenon is not scored for this case."
+  - case: M-E23
+    intent: "languages count"
+    consensus: "items = site, 6 páginas; the three languages are not represented as an item or quantity (both annotators agreed; no divergence to adjudicate)"
+    effect: "The 'languages count' phenomenon is not scored for this case."
+observations:              # intent partly not representable in the schema (one quantity per item); consistent with consensus
+  - case: M-E04
+    note: "frequency is represented (3 publicações/semana); the duration '2 meses' is not (one quantity per item)."
+  - case: M-E19
+    note: "sessions are represented (2 sessões); hours per session (3 h) are not (one quantity per item)."
+  - case: M-E28
+    note: "count is represented (2 vídeos); duration per video (30 s) is not."
+matches: "All other E and I cases agree with their stated design purpose. S labels are evenly distributed (4 per label), matching the stated design (6 labels x 4)."

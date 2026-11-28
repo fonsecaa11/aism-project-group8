@@ -1,0 +1,24 @@
+# Experiment M — block P (European Portuguese generation). Synthetic, fictitious. INPUT ONLY.
+# Outputs are rated blind by Gonçalo and Artiom with P_RUBRIC.md after the runs (plan §3.2.7).
+block: P
+cases:
+  - id: M-P01
+    tarefa: "Escreve uma mensagem curta (3 frases) para a cliente Ana Ferreira, a pedir que indique quantas páginas pretende para o site."
+  - id: M-P02
+    tarefa: "Escreve 5 títulos curtos de tarefas internas para desenvolver uma loja online."
+  - id: M-P03
+    tarefa: "Escreve uma nota interna de 2 frases a explicar que a fatura FT-014, que emitimos ao cliente Têxteis Ave, está por pagar há 18 dias após o vencimento."
+  - id: M-P04
+    tarefa: "Explica numa frase ao cliente que o valor da proposta (1.350 €) excede o orçamento que indicou (1.200 €)."
+  - id: M-P05
+    tarefa: "Escreve uma mensagem de 3 frases a confirmar ao cliente que a equipa vai começar o projeto na segunda-feira."
+  - id: M-P06
+    tarefa: "Escreve um lembrete cordial de 3 frases ao cliente Rui Sampaio sobre a fatura FT-022, vencida há 5 dias."
+  - id: M-P07
+    tarefa: "Escreve uma mensagem de 2 frases a pedir ao cliente que envie os ficheiros do logótipo e os textos do site."
+  - id: M-P08
+    tarefa: "Escreve 3 títulos curtos de tarefas para criar um formulário de contacto e uma folha de cálculo de registo de clientes."
+  - id: M-P09
+    tarefa: "Explica ao cliente, em 3 frases, que o prazo pedido (sexta-feira) não é viável e propõe um prazo de 2 semanas."
+  - id: M-P10
+    tarefa: "Resume em 3 frases, para o cliente, uma proposta com: site de 5 páginas, formulário de contacto, valor total de 1.050 € e entrega a 15/12/2026."

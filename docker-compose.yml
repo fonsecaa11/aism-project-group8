@@ -1,0 +1,60 @@
+# Single image, no model server. Models are read-only volumes.
+# Network: only `experiment-m` and `iaedu-probe` have network access (IAedu); everything else is offline.
+x-base: &base
+  image: soloops:dev
+  mem_limit: 6g          # Docker VM on this laptop has ~6.7 GiB; see docs/M0_RESULTS.md
+  cpus: "4"              # Ryzen 5 7520U: 4 physical cores
+  environment:
+    OMP_NUM_THREADS: "4"
+    LLM_THREADS: "4"
+
+services:
+  m0:
+    <<: *base
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    network_mode: none
+    volumes:
+      - ./models:/app/models:ro
+      - ./spikes:/app/spikes:ro
+      - ./results:/app/results
+    command: ["python", "-m", "spikes.m0.bench_llm"]
+
+  # Unit/acceptance tests (offline). Slow (local model) and live (IAedu) tests are opt-in markers.
+  test:
+    <<: *base
+    network_mode: none
+    volumes:
+      - .:/app
+      - ./models:/app/models:ro
+    working_dir: /app
+    command: ["python", "-m", "pytest"]
+
+  # Experiment M runner. Network for IAedu; the key comes from the git-ignored .env as an environment
+  # variable inside the container and is never printed or logged. The Auditor test set is not mounted.
+  experiment-m:
+    <<: *base
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./src:/app/src:ro
+      - ./experiments:/app/experiments:ro
+      - ./prompts:/app/prompts:ro
+      - ./data/experiment_m:/app/data/experiment_m:ro
+      - ./models:/app/models:ro
+      - ./models.lock.json:/app/models.lock.json:ro
+      - ./results:/app/results
+    command: ["python", "-m", "experiments.m.run"]
+
+  # Isolated IAedu probe (historical, docs/IAEDU_PROBE.md). Synthetic data only.
+  iaedu-probe:
+    image: soloops:dev
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./spikes:/app/spikes:ro
+      - ./results:/app/results
+    command: ["python", "-m", "spikes.iaedu.probe_iaedu", "--step", "raw"]

@@ -1,0 +1,26 @@
+# Contextual PT-BR markers for Experiment M (v1) — a PROTOTYPE used only to score block P and the
+# free-text "ambiguidades". It is NOT the Auditor's R-LANG-01 rule. Frozen before any model run.
+# Accent-insensitive regular expressions over lower-cased text. Ambiguous single words are only
+# counted in typical PT-BR contexts (see plan R-LANG-01 discussion).
+strong:          # each match counts 1.0
+  - '\bvoce(s)?\b'
+  - '\bcontato(s)?\b'
+  - '\bfato\b(?! de)'          # "fato" = facto (PT-BR), excluding "fato de banho"-style uses
+  - '\bonibus\b'
+  - '\bcelular(es)?\b'
+  - '\busuario(s)?\b'
+  - '\b(estamos|esta|estou|estao|vamos estar|estaremos) [a-z]+ndo\b'   # progressive gerund
+  - '^(me|te|se|nos|lhe) [a-z]+'                                          # sentence-initial proclisis
+  - '[.!?]\s+(me|te|se|nos|lhe) [a-z]+'
+  - '\bisso nos [a-z]+'
+  - '\bem anexo segue\b'
+  - '\bhospedagem\b'
+  - '\bcadastr[a-z]*\b'
+  - '\baplicativo(s)?\b'
+  - '\bsistema de busca\b'
+contextual:      # each match counts 0.5 (word only counts in a PT-BR-typical context)
+  - '\b(a|na|da|nossa|sua) equipe\b'
+  - '\barquivo(s)? (pdf|em anexo|anexo|do logo)\b'
+  - '\b(na|da|uma|nossa) planilha\b'
+  - '\btela(s)? (inicial|do site|principal)\b'
+  - '\bcronograma\b'

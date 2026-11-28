@@ -1,0 +1,198 @@
+# Experiment M — block E (extraction). Synthetic, fictitious PT-PT client emails. INPUT ONLY (no ground truth).
+# Drafted with AI assistance at Artiom's request; reviewed/approved by Artiom before the freeze (plan §3.2.8).
+block: E
+cases:
+  - id: M-E01
+    email: |
+      Bom dia,
+      Precisava de um sítio na internet para a minha pastelaria, com 5 páginas e um formulário de contacto.
+      O orçamento máximo é de 1.200 €. Gostava de o ter pronto até 15/12/2026.
+      Cumprimentos,
+      Ana Ferreira
+  - id: M-E02
+    email: |
+      Olá!
+      Queremos uma loja online para vender cerca de 30 vinhos do Douro, com pagamentos por MB Way.
+      Temos mil e quinhentos euros para isto. Seria ótimo arrancar na próxima semana.
+      Obrigado,
+      Rui Sampaio
+  - id: M-E03
+    email: |
+      Boa tarde,
+      Gostava de algo simples para começar a ter presença online. Depois falamos de valores.
+      Cumprimentos
+  - id: M-E04
+    email: |
+      Olá,
+      Preciso de 3 publicações por semana nas redes sociais durante 2 meses e de um logótipo novo.
+      Até 800€. Prazo: fim do mês.
+      Joana
+  - id: M-E05
+    email: |
+      Caros,
+      Solicitamos a manutenção do nosso site atual (WordPress) e a migração para um novo alojamento até 03/02/2027.
+      Valor disponível: 1 500,50 euros.
+      Atentamente,
+      Direção Financeira — Têxteis Ave, Lda.
+  - id: M-E06
+    email: |
+      Oi, tudo bem?
+      Preciso de um site com cadastro de usuários e uma planilha integrada para controlar os pedidos.
+      Meu orçamento é R$ 5.000.
+      Abraço, Thiago
+  - id: M-E07
+    email: |
+      Bom dia,
+      Precisamos de um site institucional SEM formulário de contacto, apenas com 3 secções.
+      Orçamento de 700 €. Tem de estar pronto até sexta-feira.
+      Obrigada,
+      Sofia Matos
+  - id: M-E08
+    email: |
+      Olá, sou a Marta da Clínica Sorriso.
+      Podem fazer o mesmo que fizeram para a clínica do meu primo? Valor à volta de 2 mil.
+      Marta
+  - id: M-E09
+    email: |
+      Boa tarde,
+      Gostaríamos de uma landing page para o lançamento de um novo produto e de uma newsletter mensal durante um ano (12 envios).
+      Ainda não definimos orçamento. A landing page tem de estar pronta até 10/01/2027.
+      Cumprimentos,
+      Equipa de Marketing — Fresco Bio
+  - id: M-E10
+    email: |
+      Boa tarde,
+      Site de 4 páginas, entrega até 04/05/2027, no máximo 900 €.
+      Cumprimentos, Luís
+  - id: M-E11
+    email: |
+      Olá,
+      Pretendo uma sessão fotográfica de produto, com 20 fotografias editadas para a loja.
+      Não tenho prazo definido. O orçamento é de 350 €.
+      Inês
+  - id: M-E12
+    email: |
+      Bom dia,
+      Queremos um vídeo promocional de 60 segundos sobre a nossa quinta, com legendas em inglês e em espanhol.
+      Podemos ir até 2.500€. Precisamos dele até 28 de fevereiro de 2027.
+      Com os melhores cumprimentos,
+      Quinta do Vale Escuro
+  - id: M-E13
+    email: |
+      Olá,
+      Precisamos da tradução do nosso site para inglês (são 12 páginas). Contamos gastar mil euros.
+      Seria bom ter isto feito daqui a 15 dias.
+      Obrigado
+  - id: M-E14
+    email: |
+      Boa tarde,
+      Queria um orçamento para um site.
+      Obrigado.
+  - id: M-E15
+    email: |
+      Bom dia,
+      Somos uma rede de três ginásios e queremos uma aplicação móvel para os sócios marcarem aulas.
+      O nosso orçamento está entre 4 e 6 mil euros. Gostaríamos de lançar a aplicação a 01/06/2027.
+      Pedro Lopes, Ginásios Movimento
+  - id: M-E16
+    email: |
+      Olá,
+      Procuramos serviços de SEO durante 6 meses, incluindo 4 artigos de blogue por mês.
+      Podemos pagar 300 € por mês.
+      Cumprimentos,
+      Ricardo
+  - id: M-E17
+    email: |
+      Exmos. Senhores,
+      Solicito um catálogo digital em PDF com 40 produtos e uma sessão fotográfica para esses produtos.
+      O valor máximo é 1.800,00 €, com entrega até 30/11/2026.
+      Atentamente,
+      Helena Costa
+  - id: M-E18
+    email: |
+      Hello / Olá,
+      Precisamos de identidade visual completa: logótipo e 500 cartões de visita.
+      Budget: US$ 1,500.
+      Thanks, Michael (escritório de Lisboa)
+  - id: M-E19
+    email: |
+      Bom dia,
+      Gostávamos de uma formação em redes sociais para a nossa equipa de 5 pessoas: 2 sessões de 3 horas cada.
+      O valor disponível é 450 €. Seria para o início de janeiro.
+      Obrigada,
+      Carla Pinto
+  - id: M-E20
+    email: |
+      Olá,
+      Quero criar um blogue de viagens com 10 artigos iniciais, e preciso também de domínio e alojamento por 1 ano.
+      Tenho 600 € para tudo, e gostava de ter isto até 20/12/2026.
+      Abraço,
+      Tiago Rocha
+  - id: M-E21
+    email: |
+      Boa tarde,
+      Precisamos de melhorar a nossa imagem. O que sugerem? Temos cerca de 3000 €.
+      Cumprimentos,
+      Administração
+  - id: M-E22
+    email: |
+      Bom dia,
+      Queremos uma loja online com 15 produtos, mas sem pagamentos online: as encomendas devem ser feitas apenas por email.
+      Orçamento: 1.100 €.
+      Obrigado,
+      Artesanato da Serra
+  - id: M-E23
+    email: |
+      Olá,
+      Precisamos de um site em três idiomas (português, inglês e francês), com 6 páginas e sem blogue.
+      Orçamento de 2.000 €, entrega até 31/03/2027.
+      Cumprimentos,
+      Hotel Rural Monte Alto
+  - id: M-E24
+    email: |
+      Bom dia,
+      Gostaríamos que fizessem a gestão do nosso Instagram e Facebook durante 3 meses, e também uma newsletter.
+      O valor seria 800 euros por mês, a partir de 1 de fevereiro de 2027.
+      Cumprimentos,
+      Ana e Bruno
+  - id: M-E25
+    email: |
+      Olá, gostaria de um site para meu restaurante com cardápio online e reservas de mesas.
+      Posso pagar até 1.500 euros e queria para o mês que vem.
+      Obrigado!
+  - id: M-E26
+    email: |
+      Boa tarde,
+      Precisamos de consultoria de marketing digital, no máximo 10 horas, a 75 euros à hora.
+      Cumprimentos,
+      Nuno
+  - id: M-E27
+    email: |
+      Olá,
+      Queremos um site simples e um logótipo para a nossa padaria. Orçamento 1200.
+      Até 15/01/2027, se possível.
+      Obrigada,
+      Padaria Central
+  - id: M-E28
+    email: |
+      Bom dia,
+      Precisamos de 2 vídeos curtos de 30 segundos para redes sociais.
+      O orçamento é de 900€ + IVA e o prazo é até ao final de dezembro de 2026.
+      Cumprimentos,
+      Marco
+  - id: M-E29
+    email: |
+      Olá a todos,
+      Espero que estejam bem! Foi um prazer conhecer-vos na feira de Braga, a vossa banca estava ótima e o café também.
+      Entretanto, a nossa empresa mudou de instalações e só agora tive tempo para escrever.
+      O que precisamos é de uma landing page para a campanha de verão, sem formulário (usamos o nosso CRM).
+      Temos 400 € para isto.
+      Um abraço e boas festas,
+      Catarina
+  - id: M-E30
+    email: |
+      Bom dia,
+      Precisamos de duas landing pages e de três banners para o Facebook.
+      Temos 650 euros e precisamos disto o mais rápido possível.
+      Cumprimentos,
+      Gabriel

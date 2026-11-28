@@ -1,0 +1,10 @@
+# M0 spike dependencies (pinned). torch comes from the CPU-only index (see Dockerfile).
+llama-cpp-python==0.3.37
+sentence-transformers==6.3.0
+transformers==5.24.0
+tokenizers==0.23.3
+safetensors==0.8.0
+pydantic==2.14.4
+psutil==7.2.2
+numpy==2.5.5
+scikit-learn==1.9.1

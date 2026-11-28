@@ -1,0 +1,20 @@
+service_id,tipo,descricao,unidade_preco,preco_unitario,horas_padrao,sinonimos
+WEB-PAG,site,Sítio na internet (por página),paginas,180.00,6,sitio|sitio internet|pagina internet
+WEB-LAND,landing_page,Página de destino (landing page),,350.00,10,
+WEB-LOJA,loja_online,Loja online,,1500.00,45,loja
+WEB-BLOG,blogue,Blogue integrado no sítio,,250.00,8,
+WEB-FORM,formulario_contacto,Formulário de contacto,,150.00,4,
+WEB-PAY,pagamentos_online,Integração de pagamentos online,,300.00,10,
+WEB-RES,sistema_reservas,Sistema de reservas online,,600.00,20,
+WEB-MAN,manutencao_site,Manutenção do sítio (por mês),meses,60.00,2,
+WEB-ALOJ,alojamento,Alojamento web (por mês),meses,15.00,0.5,
+WEB-DOM,dominio,Registo de domínio (1 ano),,20.00,0.5,
+WEB-SEO,seo,Otimização para motores de pesquisa (SEO),,400.00,12,
+DES-LOGO,logotipo,Design de logótipo,,300.00,10,logotipos
+DES-ID,identidade_visual,Identidade visual,,800.00,25,
+SOC-GEST,gestao_redes_sociais,Gestão de redes sociais (por mês),meses,350.00,15,
+SOC-PUB,publicacoes_redes_sociais,Pacote de publicações nas redes sociais (por mês),meses,250.00,10,
+FOT-PROD,fotografia_produto,Fotografia de produto (por fotografia),fotografias,15.00,0.5,
+VID-PROM,video,Vídeo promocional,,700.00,20,
+MKT-NEWS,newsletter,Newsletter (por envio),envios,80.00,3,
+TRD-TXT,traducao,Tradução de conteúdos,,200.00,6,

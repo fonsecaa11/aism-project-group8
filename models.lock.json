@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "models": {
+    "qwen3-1.7b-q4km": {
+      "repo": "ggml-org/Qwen3-1.7B-GGUF",
+      "revision": "daeb8e2d528a760970442092f6bf1e55c3b659eb",
+      "license": "apache-2.0",
+      "last_modified": "2025-04-28T21:10:12.000Z",
+      "files": [
+        {
+          "path": "Qwen3-1.7B-Q4_K_M.gguf",
+          "size": 1282439264,
+          "sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5"
+        },
+        {
+          "path": "README.md",
+          "size": 127,
+          "sha256": "88dcfc58886877ec8af9b8352fce0fd73991de7b8e01588ee0fafd389e53cfff"
+        }
+      ]
+    },
+    "qwen3-4b-q4km": {
+      "repo": "ggml-org/Qwen3-4B-GGUF",
+      "revision": "2f3b082b1356a6123f7ed71e65aea340da25d53c",
+      "license": "apache-2.0",
+      "last_modified": "2025-04-28T21:15:36.000Z",
+      "files": [
+        {
+          "path": "Qwen3-4B-Q4_K_M.gguf",
+          "size": 2497280640,
+          "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328"
+        },
+        {
+          "path": "README.md",
+          "size": 121,
+          "sha256": "b7733cd1c21230892755ed3d7743beb19c9e4110d341933a5e90ee83c975f5f9"
+        }
+      ]
+    },
+    "serafim-100m": {
+      "repo": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder",
+      "revision": "e7a455266e3436f89d9509364ffb1a01fd9df999",
+      "license": "mit",
+      "last_modified": "2025-01-01T16:48:54.000Z",
+      "files": [
+        {
+          "path": "1_Pooling/config.json",
+          "size": 296,
+          "sha256": "1c8bc7bd750c5c20d8707f1c5c578f5d69bb3d1d5ebcf4b2fde5128de154ec1c"
+        },
+        {
+          "path": "README.md",
+          "size": 5340,
+          "sha256": "75b4263872efa3266b8fd5f4a086efdf246a1ad645a469c07146ecf4f3e64ef5"
+        },
+        {
+          "path": "config.json",
+          "size": 895,
+          "sha256": "e912490757879cec4eaa6e9652c01d95544e1a19e8085a36e6c26644fd9b9bd5"
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "size": 171,
+          "sha256": "1cb1671e06d5a09acdfe27ecc6a29832574be66c3ca72267b2e227f064c3a236"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 435714904,
+          "sha256": "81418fd194e88b8018d06f61598c71df59e8b8136f024dbaec0fbece012bef84"
+        },
+        {
+          "path": "modules.json",
+          "size": 229,
+          "sha256": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 53,
+          "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 695,
+          "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 678043,
+          "sha256": "dbd0e62fcd673e7cc8fa730ad9998fc9e5e53aeb1cde1db4d14450eb458316c3"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1462,
+          "sha256": "7e972327ecc48d1178f532808a4493d8a8ce9a17806a2feb88988ffcb1ee0574"
+        },
+        {
+          "path": "vocab.txt",
+          "size": 209528,
+          "sha256": "69c28584c67a0e5018f85ca734aa272cc38e26b5dd0d33fffa28059299f21707"
+        }
+      ]
+    },
+    "serafim-100m-ir": {
+      "repo": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder-ir",
+      "revision": "f27c45d197ea6541dd071b1d992ec91776ee76bd",
+      "license": "mit",
+      "last_modified": "2025-01-01T16:52:08.000Z",
+      "files": [
+        {
+          "path": "1_Pooling/config.json",
+          "size": 296,
+          "sha256": "1c8bc7bd750c5c20d8707f1c5c578f5d69bb3d1d5ebcf4b2fde5128de154ec1c"
+        },
+        {
+          "path": "README.md",
+          "size": 5685,
+          "sha256": "c99faca3f5e6cccd2b1b9ed4b10b679766eef6f60b42f83d179bd92934c1bd7f"
+        },
+        {
+          "path": "config.json",
+          "size": 908,
+          "sha256": "9f270a2a759e25d4a28220586cb1039544097bc0144e6a913e643f0120e981b8"
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "size": 171,
+          "sha256": "1cb1671e06d5a09acdfe27ecc6a29832574be66c3ca72267b2e227f064c3a236"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 435714904,
+          "sha256": "0639cf10e152d132b6ec7d390268c35865ed13d70f05d3333244a92cfa5933f0"
+        },
+        {
+          "path": "modules.json",
+          "size": 229,
+          "sha256": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 53,
+          "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 695,
+          "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 678043,
+          "sha256": "dbd0e62fcd673e7cc8fa730ad9998fc9e5e53aeb1cde1db4d14450eb458316c3"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 1462,
+          "sha256": "7e972327ecc48d1178f532808a4493d8a8ce9a17806a2feb88988ffcb1ee0574"
+        },
+        {
+          "path": "vocab.txt",
+          "size": 209528,
+          "sha256": "69c28584c67a0e5018f85ca734aa272cc38e26b5dd0d33fffa28059299f21707"
+        }
+      ]
+    },
+    "multilingual-e5-small": {
+      "repo": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "license": "mit",
+      "last_modified": "2026-04-02T02:16:05.000Z",
+      "files": [
+        {
+          "path": "1_Pooling/config.json",
+          "size": 200,
+          "sha256": "987f7a67a38fa564c849bb5d277c52ab9088a84368fc0be31a354125aebb12a0"
+        },
+        {
+          "path": "config.json",
+          "size": 655,
+          "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+        },
+        {
+          "path": "model.safetensors",
+          "size": 470641600,
+          "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+        },
+        {
+          "path": "modules.json",
+          "size": 387,
+          "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 57,
+          "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "size": 5069051,
+          "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+        },
+        {
+          "path": "special_tokens_map.json",
+          "size": 167,
+          "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7"
+        },
+        {
+          "path": "tokenizer.json",
+          "size": 17082730,
+          "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+        },
+        {
+          "path": "tokenizer_config.json",
+          "size": 443,
+          "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+        }
+      ]
+    }
+  }
+}
