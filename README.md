@@ -2,6 +2,16 @@
 
 Projeto da unidade curricular **AISM — Agentes Inteligentes e Sistemas Multiagentes**.
 
+## Grupo
+
+- Leonardo Silva
+- Artiom Gusanu
+- Gonçalo Fonseca
+
+## Ligação do video
+
+https://drive.google.com/drive/folders/1ZQsdpjdxewy_HmUmjbt3-T3zCW1c5zfJ?usp=sharing
+
 ## 1. O que faz o projeto
 
 O SoloOps é um sistema multiagente para freelancers e pequenas agências digitais. Recebe o pedido de um cliente por email, em português, e transforma-o numa proposta comercial (serviços, quantidades, preços, total, orçamento e prazo). Um segundo agente audita a proposta com regras determinísticas e um terceiro converte a proposta aprovada num plano de tarefas.
@@ -165,8 +175,4 @@ requirements-opcional.txt  biblioteca opcional (modelo local)
 
 Dados: o catálogo está em `data/world/servicos.csv` e os dados da Experiência M estão em `data/experiment_m/`. São pequenos e estão incluídos no repositório. O único ficheiro grande, o modelo Qwen3-4B, não está incluído: descarrega-se com o script indicado na secção 2.
 
-## 6. Grupo
 
-- Leonardo Silva
-- Artiom Gusanu
-- Gonçalo Fonseca
