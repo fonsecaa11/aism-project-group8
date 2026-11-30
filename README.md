@@ -8,9 +8,10 @@ Projeto da unidade curricular **AISM — Agentes Inteligentes e Sistemas Multiag
 - Artiom Gusanu
 - Gonçalo Fonseca
 
-## Ligação do video
+## Vídeo e apresentação
 
-https://drive.google.com/drive/folders/1ZQsdpjdxewy_HmUmjbt3-T3zCW1c5zfJ?usp=sharing
+- Vídeo: https://drive.google.com/drive/folders/1ZQsdpjdxewy_HmUmjbt3-T3zCW1c5zfJ?usp=sharing
+- Apresentação da defesa: [`docs/SoloOps_Apresentacao.pdf`](docs/SoloOps_Apresentacao.pdf)
 
 ## 1. O que faz o projeto
 
@@ -136,6 +137,7 @@ O programa termina com código 0 (código 1 se algum cenário divergir). Os trê
 | A — Fluxo aprovado | Pedido → proposta de 1050 € → auditoria sem findings → plano de tarefas | `status=completed, reason=approved`, 1 tentativa |
 | B — Correção automática | A 1.ª proposta esquece os "dois logótipos" → Auditor devolve (R-COM-02) → correção → aprovação | `status=completed, reason=approved`, 2 tentativas |
 | C — Escalamento humano | Total de 1050 € acima do orçamento de 800 € → devolvido 2 vezes → escalado à 3.ª | `status=escalated, reason=auditor_escalate`, 3 tentativas |
+| D — Prazo inventado | A extração transforma "daqui a duas semanas" em 07/12/2026 → Auditor devolve (R-COM-05) → a correção remove a data sem a substituir → escalado para revisão humana (P2) | `status=escalated, reason=auditor_escalate`, 2 tentativas |
 
 Em cada cenário a linha `Verificação: OK (...)` confirma que o resultado é o esperado. Só a chamada ao LLM é simulada; o bus, o Orchestrator, os preços, a auditoria, a correção e o plano correm o código real.
 
